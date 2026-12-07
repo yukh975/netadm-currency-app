@@ -32,7 +32,7 @@
 
 - **[Releases](https://git.home.yukh.net/yukh/netadm-currency-bot/-/releases)** —
   подписанный APK (сборка `direct` со встроенной проверкой обновлений).
-- Публикация в каталоге **F-Droid** готовится.
+- **[F-Droid](https://f-droid.org/packages/net.yukh.currency/)** — установка и обновления из каталога.
 
 ## Конфиденциальность
 
@@ -50,3 +50,8 @@
 ## Лицензия
 
 [MIT](LICENSE) © 2026 Yuriy Khachaturian
+
+## Другие проекты
+
+- [Twinbox](https://twinbox.yukh.net/ru/)
+- [TermiPort](https://termiport.com/ru/)

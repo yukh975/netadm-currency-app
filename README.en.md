@@ -28,7 +28,7 @@ data collection.
 
 - **[Releases](https://git.home.yukh.net/yukh/netadm-currency-bot/-/releases)** —
   signed APK (the `direct` build with a built-in update check).
-- **F-Droid** catalog publication is in progress.
+- **[F-Droid](https://f-droid.org/packages/net.yukh.currency/)** — install and update through the catalog.
 
 ## Privacy
 
@@ -46,3 +46,8 @@ your device only.
 ## License
 
 [MIT](LICENSE) © 2026 Yuriy Khachaturian
+
+## Other projects
+
+- [Twinbox](https://twinbox.yukh.net/)
+- [TermiPort](https://termiport.com/)
