@@ -61,6 +61,10 @@
     <string name="proj_xui_manual_sub">Documentation for the 3x-ui panel</string>
     <string name="proj_netadm">netadm.pro</string>
     <string name="proj_netadm_sub">Tools for network and system administrators</string>
+    <string name="proj_termiport">TermiPort</string>
+    <string name="proj_termiport_sub">Terminal and SSH client</string>
+    <string name="proj_twinbox">Twinbox</string>
+    <string name="proj_twinbox_sub">IPTV and SMB video player for Android TV and Android phones</string>
     <string name="update_via_fdroid">Installed from F-Droid — updates come through the F-Droid catalog.</string>
 
     <string name="copyright">© 2026 Yuriy Khachaturian</string>

@@ -60,6 +60,10 @@
     <string name="proj_xui_manual_sub">Документация по панели 3x-ui</string>
     <string name="proj_netadm">netadm.pro</string>
     <string name="proj_netadm_sub">Инструменты для сетевых и системных администраторов</string>
+    <string name="proj_termiport">TermiPort</string>
+    <string name="proj_termiport_sub">Терминал и SSH-клиент</string>
+    <string name="proj_twinbox">Twinbox</string>
+    <string name="proj_twinbox_sub">Плеер IPTV и SMB для Android TV и телефонов на Android</string>
     <string name="update_via_fdroid">Установлено из F-Droid — обновления приходят через каталог F-Droid.</string>
 
     <string name="copyright">© 2026 Yuriy Khachaturian</string>

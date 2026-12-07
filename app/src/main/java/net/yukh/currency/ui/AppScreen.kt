@@ -31,6 +31,8 @@ import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.outlined.Dns
 import androidx.compose.material.icons.outlined.Router
+import androidx.compose.material.icons.outlined.LiveTv
+import androidx.compose.material.icons.outlined.Terminal
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Settings
@@ -494,6 +496,8 @@ private const val SITE_URL = "https://yukh.net"
 private const val XUI_URL = "https://f-droid.org/packages/net.yukh.xui"
 private const val XUI_MANUAL_URL = "https://github.com/yukh975/3X-UI-Manual"
 private const val NETADM_URL = "https://netadm.pro"
+private const val TERMIPORT_URL = "https://termiport.com/"
+private const val TWINBOX_URL = "https://twinbox.yukh.net/"
 private const val BOT_URL = "https://t.me/netadm_currency_bot"
 
 @Composable
@@ -567,6 +571,20 @@ private fun AboutScreen(vm: MainViewModel) {
                     title = stringResource(R.string.proj_netadm),
                     subtitle = stringResource(R.string.proj_netadm_sub),
                     onClick = { uri.openUri(NETADM_URL) },
+                )
+                HorizontalDivider()
+                ProjectRow(
+                    icon = Icons.Outlined.Terminal,
+                    title = stringResource(R.string.proj_termiport),
+                    subtitle = stringResource(R.string.proj_termiport_sub),
+                    onClick = { uri.openUri(TERMIPORT_URL) },
+                )
+                HorizontalDivider()
+                ProjectRow(
+                    icon = Icons.Outlined.LiveTv,
+                    title = stringResource(R.string.proj_twinbox),
+                    subtitle = stringResource(R.string.proj_twinbox_sub),
+                    onClick = { uri.openUri(TWINBOX_URL) },
                 )
             }
         }
